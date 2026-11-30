@@ -4,6 +4,13 @@ Welcome to my open-source contribution portfolio.
 
 This repository tracks my contributions to open-source projects, including bug fixes, documentation improvements, and other contributions. Each contribution has a separate document with details about the problem, implementation, testing, and review process.
 
+## Contributions
+
+| Project | Contribution | Status | Details |
+| --- | --- | --- | --- |
+| WooCommerce Google Analytics Integration | [PR #700 — Skip purchase tracking for failed and cancelled orders](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/700) | Merged | [Documentation](WooCommerce_PR_699/README.md) |
+| WooCommerce Google Analytics Integration | [PR #743 — Fix stale coupon data in classic checkout tracking](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/743) | Merged | [Documentation](WooCommerce_PR_743/README.md) |
+
 ## What You'll Find Here
 
 - A record of my open-source contributions.
