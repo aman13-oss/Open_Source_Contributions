@@ -4,13 +4,18 @@ Welcome to my open-source contribution portfolio.
 
 This repository tracks my contributions to open-source projects, including bug fixes, documentation improvements, and other contributions. Each contribution has a separate document with details about the problem, implementation, testing, and review process.
 
-## Contributions
+## Pull Requests
 
 | Project | Contribution | Status | Details |
 | --- | --- | --- | --- |
-| WooCommerce Google Analytics Integration | [PR #700 — Skip purchase tracking for failed and cancelled orders](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/700) | Merged | [Documentation](WooCommerce_PR_699/README.md) |
-| WooCommerce Google Analytics Integration | [PR #743 — Fix stale coupon data in classic checkout tracking](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/743) | Merged | [Documentation](WooCommerce_PR_743/README.md) |
-| WooCommerce Google Analytics Integration | [Issue #745 — Incorrect classic cart variation removal tracking](https://github.com/woocommerce/woocommerce-google-analytics-integration/issues/745) | Reported; local fix ready | [Documentation](WooCommerce_Issue_745/README.md) |
+| WooCommerce Google Analytics Integration | [PR #700 — Skip purchase tracking for failed and cancelled orders](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/700) | Merged | [Documentation](Pull_Requests/WooCommerce_PR_699/README.md) |
+| WooCommerce Google Analytics Integration | [PR #743 — Fix stale coupon data in classic checkout tracking](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/743) | Merged | [Documentation](Pull_Requests/WooCommerce_PR_743/README.md) |
+
+## Issues
+
+| Project | Issue | Status | Details |
+| --- | --- | --- | --- |
+| WooCommerce Google Analytics Integration | [Issue #745 — Incorrect classic cart variation removal tracking](https://github.com/woocommerce/woocommerce-google-analytics-integration/issues/745) | Reported; local fix ready | [Documentation](Issues/WooCommerce_Issue_745/README.md) |
 
 ## What You'll Find Here
 
@@ -21,7 +26,8 @@ This repository tracks my contributions to open-source projects, including bug f
 
 ## Repository Structure
 
-- Each contribution is documented separately in its own folder, with details about the problem, solution, testing, and  pull request.
+- `Pull_Requests/` — Pull request documentation, implementation, testing and review outcomes.
+- `Issues/` — Bug discoveries, reproduction steps, root causes and resolution progress.
 
 ## Goals
 
