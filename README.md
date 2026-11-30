@@ -17,6 +17,12 @@ This repository tracks my contributions to open-source projects, including bug f
 | --- | --- | --- | --- |
 | WooCommerce Google Analytics Integration | [Issue #745 — Incorrect classic cart variation removal tracking](https://github.com/woocommerce/woocommerce-google-analytics-integration/issues/745) | Reported; local fix ready | [Documentation](Issues/WooCommerce_Issue_745/README.md) |
 
+## Code Reviews
+
+| Project | Review | Status | Details |
+| --- | --- | --- | --- |
+| WooCommerce Google Analytics Integration | [PR #703 — Block grid add-to-cart tracking](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/703#pullrequestreview-6119552480) | Review submitted (Comment) | [Documentation](Code_Reviews/WooCommerce_PR_703/README.md) |
+
 ## What You'll Find Here
 
 - A record of my open-source contributions.
@@ -28,6 +34,8 @@ This repository tracks my contributions to open-source projects, including bug f
 
 - `Pull_Requests/` — Pull request documentation, implementation, testing and review outcomes.
 - `Issues/` — Bug discoveries, reproduction steps, root causes and resolution progress.
+
+- `Code_Reviews/` — Independent review notes, testing results and limitations.
 
 ## Goals
 
