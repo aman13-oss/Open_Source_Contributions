@@ -7,7 +7,7 @@
 - Title: Report add_to_cart from block grid buttons only once the store accepts the add
 - [Submitted review](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/703#pullrequestreview-6119552480)
 - Review type: Comment (testing-based review, not approval)
-- Status: Review submitted
+- Status: Review submitted (comment); PR merged into `trunk` on December 1, 2026
 
 ## Review scope
 
@@ -38,4 +38,4 @@ Server-side rejection was not manually verified; no additional request was obser
 
 ## Outcome
 
-No tracking defects were confirmed in the tested scenarios. A review comment documenting the results and limitations was submitted. This was not an approval or a claim that the PR was merged.
+No tracking defects were confirmed in the tested scenarios. A review comment documenting the results and limitations was submitted. The review was a testing-based comment, not an approval. The PR was subsequently approved by a maintainer and merged into `trunk` on December 1, 2026.
