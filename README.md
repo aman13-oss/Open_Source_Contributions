@@ -22,6 +22,7 @@ This repository tracks my contributions to open-source projects, including bug f
 | Project | Review | Status | Details |
 | --- | --- | --- | --- |
 | WooCommerce Google Analytics Integration | [PR #703 — Block grid add-to-cart tracking](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/703#pullrequestreview-6119552480) | Review submitted (Comment) | [Documentation](Code_Reviews/WooCommerce_PR_703/README.md) |
+| Feature-engine | [PR #1138 — Fix duplicate replacement category in RareLabelEncoder](https://github.com/feature-engine/feature_engine/pull/1138) | Review submitted (Comment) | [Documentation](Code_Reviews/Feature_Engine_PR_1138/README.md) |
 
 ## What You'll Find Here
 
