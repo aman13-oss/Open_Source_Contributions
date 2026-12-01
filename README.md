@@ -16,6 +16,7 @@ This repository tracks my contributions to open-source projects, including bug f
 | Project | Issue | Status | Details |
 | --- | --- | --- | --- |
 | WooCommerce Google Analytics Integration | [Issue #745 — Incorrect classic cart variation removal tracking](https://github.com/woocommerce/woocommerce-google-analytics-integration/issues/745) | Reported; local fix ready | [Documentation](Issues/WooCommerce_Issue_745/README.md) |
+| Feature-engine | [Issue #1141 — RandomSampleImputer fails with duplicate indexes](https://github.com/feature-engine/feature_engine/issues/1141) | Reported; local fix ready | [Documentation](Issues/Feature_Engine_Issue_1141/README.md) |
 
 ## Code Reviews
 
