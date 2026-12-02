@@ -4,6 +4,17 @@ Welcome to my open-source contribution portfolio.
 
 This repository tracks my contributions to open-source projects, including bug fixes, documentation improvements, and other contributions. Each contribution has a separate document with details about the problem, implementation, testing, and review process.
 
+## Release Highlights
+
+### Google Analytics for WooCommerce — Version 2.5.0
+
+Two of my merged bug fixes were included in the [official v2.5.0 release changelog (PR #747)](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/747), merged on December 2, 2026.
+
+- **[PR #700 — Skip purchase tracking for failed and cancelled orders](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/700):** Prevents incorrect GA4 purchase events for unsuccessful orders.
+- **[PR #743 — Fix stale coupon data in classic checkout tracking](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/743):** Ensures checkout analytics reflect coupon changes.
+
+The release changelog also recognizes **[@aman13-oss](https://github.com/aman13-oss)** as a first-time contributor.
+
 ## Pull Requests
 
 | Project | Contribution | Status | Details |
