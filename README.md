@@ -21,6 +21,7 @@ The release changelog also recognizes **[@aman13-oss](https://github.com/aman13-
 | --- | --- | --- | --- |
 | WooCommerce Google Analytics Integration | [PR #700 — Skip purchase tracking for failed and cancelled orders](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/700) | Merged | [Documentation](Pull_Requests/WooCommerce_PR_699/README.md) |
 | WooCommerce Google Analytics Integration | [PR #743 — Fix stale coupon data in classic checkout tracking](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/743) | Merged | [Documentation](Pull_Requests/WooCommerce_PR_743/README.md) |
+| WooCommerce Google Analytics Integration | [PR #752 — Fix rapid repeated add-to-cart events in block product grids](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/752) | Merged (Dec 4, 2026) | [Documentation](Pull_Requests/WooCommerce_PR_752/README.md) |
 
 ## Issues
 
