@@ -22,12 +22,13 @@ The release changelog also recognizes **[@aman13-oss](https://github.com/aman13-
 | WooCommerce Google Analytics Integration | [PR #700 — Skip purchase tracking for failed and cancelled orders](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/700) | Merged | [Documentation](Pull_Requests/WooCommerce_PR_699/README.md) |
 | WooCommerce Google Analytics Integration | [PR #743 — Fix stale coupon data in classic checkout tracking](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/743) | Merged | [Documentation](Pull_Requests/WooCommerce_PR_743/README.md) |
 | WooCommerce Google Analytics Integration | [PR #752 — Fix rapid repeated add-to-cart events in block product grids](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/752) | Merged (Dec 4, 2026) | [Documentation](Pull_Requests/WooCommerce_PR_752/README.md) |
+| WooCommerce Google Analytics Integration | [PR #748 — Fix classic cart variation removal tracking](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/748) | Merged (Dec 7, 2026) | [Documentation](Pull_Requests/WooCommerce_PR_748/README.md) |
 
 ## Issues
 
 | Project | Issue | Status | Details |
 | --- | --- | --- | --- |
-| WooCommerce Google Analytics Integration | [Issue #745 — Incorrect classic cart variation removal tracking](https://github.com/woocommerce/woocommerce-google-analytics-integration/issues/745) | Reported; local fix ready | [Documentation](Issues/WooCommerce_Issue_745/README.md) |
+| WooCommerce Google Analytics Integration | [Issue #745 — Incorrect classic cart variation removal tracking](https://github.com/woocommerce/woocommerce-google-analytics-integration/issues/745) | Resolved — PR #748 merged | [Documentation](Issues/WooCommerce_Issue_745/README.md) |
 | Feature-engine | [Issue #1141 — RandomSampleImputer fails with duplicate indexes](https://github.com/feature-engine/feature_engine/issues/1141) | Reported; local fix ready | [Documentation](Issues/Feature_Engine_Issue_1141/README.md) |
 
 ## Code Reviews
