@@ -1,64 +1,62 @@
-# WooCommerce Issue #745 — Incorrect variation removal tracking
+# WooCommerce Issue #745 — Incorrect Variation Removal Tracking
 
 **Project:** WooCommerce Google Analytics Integration
 
 **Issue:** [#745 — Classic cart: Removing a product variation tracks the wrong variation in remove_from_cart event](https://github.com/woocommerce/woocommerce-google-analytics-integration/issues/745)
 
-**Status:** Bug reported; local fix committed; awaiting maintainer feedback before PR submission.
+**Status:** Closed as completed — fixed by [merged PR #748](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/748) on **December 7, 2026**.
 
-## Bug discovery and reproduction
+## Bug Discovery and Reproduction
 
-I investigated the classic cart removal tracking code, configured a local WooCommerce test store, and created a variable product with Red and Blue variations sharing parent product ID 17. I used the classic cart shortcode and tested as a guest in Chrome Incognito.
+The classic WooCommerce cart could incorrectly report the variation removed from the cart to GA4. I reproduced the issue in a local WooCommerce store, using a variable product with Red and Blue variants sharing a parent product ID.
 
 1. Add one Red T-shirt (₹500) and two Blue T-shirts (₹700 each).
-2. Open the classic cart and remove the Blue variation.
-3. Inspect the GA4 `remove_from_cart` event in `window.dataLayer`.
+2. Open the classic cart using `[woocommerce_cart]`.
+3. Remove the Blue variation.
+4. Inspect the GA4 `remove_from_cart` event in `window.dataLayer`.
 
-| Field | Incorrect event | Expected and verified after fix |
+| Field | Incorrect event | Expected / verified after fix |
 | --- | --- | --- |
-| Product ID | 17 | 17 |
 | Variation | color: Red | color: Blue |
 | Quantity | 1 | 2 |
-| Unit price | 500 | 700 |
+| Unit price | ₹500 | ₹700 |
 
-## Root cause
+## Root Cause
 
-`removeFromCartHandler` in `assets/js/src/integrations/classic.js` looked up products by parent product ID. Multiple variations can share that ID, so the lookup could return the first variation instead of the removed cart item.
+`removeFromCartHandler` in `assets/js/src/integrations/classic.js` used the parent product ID to locate a removed product. Different variations can share the same parent ID, so this could select the wrong cart line.
 
-## Local implementation
+## Fix and Review Outcome
 
-- Created branch `fix/745-classic-cart-variation-removal`.
-- Reused the existing cart-row lookup helper `getProductFromCartItemRow` to identify the item using its cart item key.
-- Retained the existing product-ID lookup for removals outside the classic cart row, including the mini-cart.
-- Added a guard to avoid dispatching an event without a resolved product.
-- Resolved variable-shadowing and formatting lint errors.
+The completed fix in PR #748:
 
-## Testing and validation
+- Identifies removals by classic cart-row/cart item key instead of relying solely on parent product ID.
+- Handles mini-cart variation removals via `data-cart_item_key`.
+- Preserves simple-product tracking, including items added after page load through AJAX.
+- Supports sold-individually product variations with hidden quantity input fields.
+- Adds regression coverage for cart and mini-cart removals, with shared test setup.
 
-- Added `tests/js/classic-cart-removal.test.js`.
-- Confirmed the variation regression test failed before the fix and passed afterward.
-- Added classic-cart and mini-cart simple-product regression tests.
-- Baseline: 109 JavaScript tests passed. After changes: 112/112 passed.
-- Development webpack build succeeded.
-- Manually verified the corrected Blue variation payload in the browser.
-- ESLint, whitespace checks and pre-commit lint-staged checks passed. A non-blocking React detection warning remained.
+Maintainer **@triple0t** tested the fix, confirmed the correct variations are reported by both cart and mini-cart, and approved the PR. The original issue was closed on merge.
 
-## Local commit
+## Testing
 
-- Commit: `d25deb4`
-- Message: `Fix classic cart removal tracking for product variations`
-- Two files changed; 174 insertions and 3 deletions.
-- Working tree clean after commit.
+**Final local checks after rebase:**
+- JavaScript tests: **121/121 passed**.
+- Cart removal regression tests: **6 passed**.
+- ESLint and `git diff --check`: Passed.
 
-## Environment
+**GitHub CI:** Required checks passed, including E2E, JS, PHP, static analysis, and build checks.
 
-WooCommerce Google Analytics Integration 2.4.5, WooCommerce 11.3.1, Docker/wp-env, Chrome guest session, local trunk baseline `e5b1bd1`.
+An unrelated Blocks add-to-cart CI regression was resolved in the separately merged [PR #752](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/752). PR #748 was then rebased onto updated `trunk` and passed CI.
 
-## Next steps
+## Original Development Notes
 
-- Await maintainer feedback.
-- Check remaining edge cases, including multiple variations in the mini-cart.
-- Push the fix branch and submit a linked pull request when ready.
-- Update this record with review and merge outcomes.
+The initial local change was made on branch `fix/745-classic-cart-variation-removal`, with an early commit `d25deb4`. Initially, the test suite covered the main classic cart and simple-product removal; maintainer feedback prompted expanded mini-cart, AJAX, and sold-individually tests before the final merge.
 
-The fix is currently local; no pull request or merge is claimed.
+## Merge Details and Proof
+
+- [Original issue #745 — closed](https://github.com/woocommerce/woocommerce-google-analytics-integration/issues/745)
+- [Merged PR #748](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/748)
+- [Merge commit `587da4f`](https://github.com/woocommerce/woocommerce-google-analytics-integration/commit/587da4f9249f2441e10c97539bbbfaf063c543ec)
+- [Detailed PR #748 documentation](../../Pull_Requests/WooCommerce_PR_748/README.md)
+
+**Merged on:** December 7, 2026, into `woocommerce:trunk`, by [@triple0t](https://github.com/triple0t).
