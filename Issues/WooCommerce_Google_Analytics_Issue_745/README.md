@@ -57,6 +57,6 @@ The initial local change was made on branch `fix/745-classic-cart-variation-remo
 - [Original issue #745 — closed](https://github.com/woocommerce/woocommerce-google-analytics-integration/issues/745)
 - [Merged PR #748](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/748)
 - [Merge commit `587da4f`](https://github.com/woocommerce/woocommerce-google-analytics-integration/commit/587da4f9249f2441e10c97539bbbfaf063c543ec)
-- [Detailed PR #748 documentation](../../Pull_Requests/WooCommerce_PR_748/README.md)
+- [Detailed PR #748 documentation](../../Pull_Requests/WooCommerce_Google_Analytics_PR_748/README.md)
 
 **Merged on:** December 7, 2026, into `woocommerce:trunk`, by [@triple0t](https://github.com/triple0t).

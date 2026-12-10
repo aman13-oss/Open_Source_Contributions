@@ -19,17 +19,17 @@ The release changelog also recognizes **[@aman13-oss](https://github.com/aman13-
 
 | Project | Contribution | Status | Details |
 | --- | --- | --- | --- |
-| WooCommerce Google Analytics Integration | [PR #700 — Skip purchase tracking for failed and cancelled orders](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/700) | Merged | [Documentation](Pull_Requests/WooCommerce_PR_699/README.md) |
-| WooCommerce Google Analytics Integration | [PR #743 — Fix stale coupon data in classic checkout tracking](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/743) | Merged | [Documentation](Pull_Requests/WooCommerce_PR_743/README.md) |
-| WooCommerce Google Analytics Integration | [PR #752 — Fix rapid repeated add-to-cart events in block product grids](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/752) | Merged (Dec 4, 2026) | [Documentation](Pull_Requests/WooCommerce_PR_752/README.md) |
-| WooCommerce Google Analytics Integration | [PR #748 — Fix classic cart variation removal tracking](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/748) | Merged (Dec 7, 2026) | [Documentation](Pull_Requests/WooCommerce_PR_748/README.md) |
+| WooCommerce Google Analytics Integration | [PR #700 — Skip purchase tracking for failed and cancelled orders](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/700) | Merged | [Documentation](Pull_Requests/WooCommerce_Google_Analytics_PR_699/README.md) |
+| WooCommerce Google Analytics Integration | [PR #743 — Fix stale coupon data in classic checkout tracking](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/743) | Merged | [Documentation](Pull_Requests/WooCommerce_Google_Analytics_PR_743/README.md) |
+| WooCommerce Google Analytics Integration | [PR #752 — Fix rapid repeated add-to-cart events in block product grids](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/752) | Merged (Dec 4, 2026) | [Documentation](Pull_Requests/WooCommerce_Google_Analytics_PR_752/README.md) |
+| WooCommerce Google Analytics Integration | [PR #748 — Fix classic cart variation removal tracking](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/748) | Merged (Dec 7, 2026) | [Documentation](Pull_Requests/WooCommerce_Google_Analytics_PR_748/README.md) |
 | WooCommerce Core | [PR #71618 — Fix email preview personalizer context and document preview hooks](https://github.com/woocommerce/woocommerce/pull/71618) | Merged (Dec 10, 2026) | [Documentation](Pull_Requests/WooCommerce_Core_PR_71618/README.md) |
 
 ## Issues
 
 | Project | Issue | Status | Details |
 | --- | --- | --- | --- |
-| WooCommerce Google Analytics Integration | [Issue #745 — Incorrect classic cart variation removal tracking](https://github.com/woocommerce/woocommerce-google-analytics-integration/issues/745) | Resolved — PR #748 merged | [Documentation](Issues/WooCommerce_Issue_745/README.md) |
+| WooCommerce Google Analytics Integration | [Issue #745 — Incorrect classic cart variation removal tracking](https://github.com/woocommerce/woocommerce-google-analytics-integration/issues/745) | Resolved — PR #748 merged | [Documentation](Issues/WooCommerce_Google_Analytics_Issue_745/README.md) |
 | WooCommerce Core | [Issue #70872 — Document email preview contract and pass email post to filter](https://github.com/woocommerce/woocommerce/issues/70872) | Resolved — PR #71618 merged | [Documentation](Issues/WooCommerce_Core_Issue_70872/README.md) |
 | Feature-engine | [Issue #1141 — RandomSampleImputer fails with duplicate indexes](https://github.com/feature-engine/feature_engine/issues/1141) | Reported; local fix ready | [Documentation](Issues/Feature_Engine_Issue_1141/README.md) |
 
@@ -37,7 +37,7 @@ The release changelog also recognizes **[@aman13-oss](https://github.com/aman13-
 
 | Project | Review | Status | Details |
 | --- | --- | --- | --- |
-| WooCommerce Google Analytics Integration | [PR #703 — Block grid add-to-cart tracking](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/703#pullrequestreview-6119552480) | Review submitted (Comment); PR merged | [Documentation](Code_Reviews/WooCommerce_PR_703/README.md) |
+| WooCommerce Google Analytics Integration | [PR #703 — Block grid add-to-cart tracking](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/703#pullrequestreview-6119552480) | Review submitted (Comment); PR merged | [Documentation](Code_Reviews/WooCommerce_Google_Analytics_PR_703/README.md) |
 | Feature-engine | [PR #1138 — Fix duplicate replacement category in RareLabelEncoder](https://github.com/feature-engine/feature_engine/pull/1138) | Review submitted (Comment) | [Documentation](Code_Reviews/Feature_Engine_PR_1138/README.md) |
 
 ## What You'll Find Here
