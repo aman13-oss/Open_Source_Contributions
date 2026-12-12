@@ -25,6 +25,7 @@ The release changelog also recognizes **[@aman13-oss](https://github.com/aman13-
 | WooCommerce Google Analytics Integration | [PR #748 — Fix classic cart variation removal tracking](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/748) | Merged (Dec 7, 2026) | [Documentation](Pull_Requests/WooCommerce_Google_Analytics_PR_748/README.md) |
 | WooCommerce Core | [PR #71618 — Fix email preview personalizer context and document preview hooks](https://github.com/woocommerce/woocommerce/pull/71618) | Merged (Dec 10, 2026) | [Documentation](Pull_Requests/WooCommerce_Core_PR_71618/README.md) |
 | WooCommerce Core | [PR #72133 — Fix fulfillment drawer staying visible after closing quickly](https://github.com/woocommerce/woocommerce/pull/72133) | Merged (Dec 11, 2026) | [Documentation](Pull_Requests/WooCommerce_Core_PR_72133/README.md) |
+| WooCommerce Core | [PR #72139 — Fix fulfillment CSV mapping dropdowns on narrow screens](https://github.com/woocommerce/woocommerce/pull/72139) | Merged (Dec 12, 2026) | [Documentation](Pull_Requests/WooCommerce_Core_PR_72139/README.md) |
 
 ## Issues
 
