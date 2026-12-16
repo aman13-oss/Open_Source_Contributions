@@ -15,6 +15,12 @@ Two of my merged bug fixes were included in the [official v2.5.0 release changel
 
 The release changelog also recognizes **[@aman13-oss](https://github.com/aman13-oss)** as a first-time contributor.
 
+## IIITA OpenCode 2026
+
+Participated in the IIIT Allahabad OpenCode open-source challenge. As of December 16, 2026, GitHub lists **30 merged pull requests across 19 projects**.
+
+[View all IIITA OpenCode contributions](IIITA-OpenCode-2026/README.md)
+
 ## Pull Requests
 
 | Project | Contribution | Status | Details |
@@ -51,6 +57,7 @@ The release changelog also recognizes **[@aman13-oss](https://github.com/aman13-
 
 ## Repository Structure
 
+- `IIITA-OpenCode-2026/` — Consolidated record of merged OpenCode challenge pull requests.
 - `Pull_Requests/` — Pull request documentation, implementation, testing and review outcomes.
 - `Issues/` — Bug discoveries, reproduction steps, root causes and resolution progress.
 
