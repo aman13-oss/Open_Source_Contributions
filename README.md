@@ -2,7 +2,7 @@
 
  Welcome to my open-source contribution portfolio.
 
-This repository tracks my contributions to open-source projects, including bug fixes, documentation improvements, and other contributions. Each contribution has a separate document with details about the problem, implementation, testing, and review process.
+This repository tracks my all contributions to open-source projects, including bug fixes, documentation improvements, and other contributions. Each contribution has a separate document with details about the problem, implementation, testing, and review process.
 
 ## Release Highlights
 
