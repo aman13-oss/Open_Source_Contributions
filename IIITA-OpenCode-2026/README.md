@@ -2,11 +2,27 @@
 
 OpenCode 2026 is an open-source challenge organized by IIIT Allahabad. This folder documents my contributions as [@aman13-oss](https://github.com/aman13-oss) to projects in the [OpenCode GitHub organization](https://github.com/opencodeiiita).
 
+## Browse by domain
+
+| Domain | Merged PRs |
+| --- | ---: |
+| [Web and App Development](Web_and_App_Development/README.md) | 9 |
+| [AI ML](AI_ML/README.md) | 2 |
+| [Competitive Programming](Competitive_Programming/README.md) | 3 |
+| [Game Development](Game_Development/README.md) | 9 |
+| [UI UX](UI_UX/README.md) | 2 |
+| [Product Management](Product_Management/README.md) | 1 |
+| [Blockchain](Blockchain/README.md) | 1 |
+| [Systems and Networking](Systems_and_Networking/README.md) | 2 |
+| [Onboarding and General](Onboarding_and_General/README.md) | 1 |
+
+Domains are portfolio categories, not verified official competition tracks. Onboarding PRs are grouped by their project domain where known; specific cross-domain contributions are grouped by their work.
+
 ## Merged pull requests
 
 - Total merged PRs: **30**
 - Projects: **19**
-- Snapshot: December 16, 2026
+- Snapshot verified: December 18, 2026
 
 | Project | Pull request | Contribution | Status |
 | --- | --- | --- | --- |
