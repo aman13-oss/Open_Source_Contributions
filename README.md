@@ -72,6 +72,6 @@ Participated in the IIIT Allahabad OpenCode open-source challenge. As of Decembe
 
 ---
 
-More contributions will be added as I continue contributing to open-source projects.
+More contributions will be added as I continue contributing to all open-source projects.
 
 OpenCode contributions are organized by technical domain.
