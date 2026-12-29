@@ -1,8 +1,8 @@
 # Open Source Contributions
 
- Welcome to my open-source contribution portfolio.
+Welcome to my open-source contribution portfolio.
 
-This repository tracks my all contributions to open-source projects, including bug fixes, documentation improvements, and other contributions. Each contribution has a separate document with details about the problem, implementation, testing, and review process.
+This repository tracks my contributions to open-source projects, including bug fixes, documentation improvements, and other contributions. Each contribution has a separate document with details about the problem, implementation, testing, and review process.
 
 ## Release Highlights
 
@@ -17,7 +17,7 @@ The release changelog also recognizes **[@aman13-oss](https://github.com/aman13-
 
 ## IIITA OpenCode 2026
 
-Participated in the IIIT Allahabad OpenCode open-source challenge. As of December 16, 2026, GitHub lists **30 merged pull requests across 19 projects**.
+Participated in the IIIT Allahabad OpenCode open-source challenge. As of December 29, 2026, this portfolio records **33 merged pull requests across 19 projects**.
 
 [View all IIITA OpenCode contributions](IIITA-OpenCode-2026/README.md)
 
@@ -32,6 +32,10 @@ Participated in the IIIT Allahabad OpenCode open-source challenge. As of Decembe
 | WooCommerce Core | [PR #71618 — Fix email preview personalizer context and document preview hooks](https://github.com/woocommerce/woocommerce/pull/71618) | Merged (Dec 10, 2026) | [Documentation](Pull_Requests/WooCommerce_Core_PR_71618/README.md) |
 | WooCommerce Core | [PR #72133 — Fix fulfillment drawer staying visible after closing quickly](https://github.com/woocommerce/woocommerce/pull/72133) | Merged (Dec 11, 2026) | [Documentation](Pull_Requests/WooCommerce_Core_PR_72133/README.md) |
 | WooCommerce Core | [PR #72139 — Fix fulfillment CSV mapping dropdowns on narrow screens](https://github.com/woocommerce/woocommerce/pull/72139) | Merged (Dec 12, 2026) | [Documentation](Pull_Requests/WooCommerce_Core_PR_72139/README.md) |
+| WooCommerce Google Analytics Integration | [PR #761 — Fix GA4 purchase revenue rounding for discounted orders](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/761) | Merged | [Documentation](Pull_Requests/WooCommerce_Google_Analytics_PR_761/README.md) |
+| WooCommerce Google Analytics Integration | [PR #780 — Preserve checkout cart JSON with HTML entities](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/780) | Merged (Dec 28, 2026) | [Documentation](Pull_Requests/WooCommerce_Google_Analytics_PR_780/README.md) |
+| WooCommerce Google Analytics Integration | [PR #775 — Restore GA4 404 event tracking](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/775) | Open — review in progress | [Documentation](Pull_Requests/WooCommerce_Google_Analytics_PR_775/README.md) |
+| WooCommerce Google Analytics Integration | [PR #777 — Include coupons in purchase events](https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/777) | Open | [Documentation](Pull_Requests/WooCommerce_Google_Analytics_PR_777/README.md) |
 
 ## Issues
 
@@ -57,11 +61,10 @@ Participated in the IIIT Allahabad OpenCode open-source challenge. As of Decembe
 
 ## Repository Structure
 
-- `IIITA-OpenCode-2026/` — Consolidated record of merged OpenCode challenge pull requests.
-- `Pull_Requests/` — Pull request documentation, implementation, testing and review outcomes.
-- `Issues/` — Bug discoveries, reproduction steps, root causes and resolution progress.
-
-- `Code_Reviews/` — Independent review notes, testing results and limitations.
+- IIITA-OpenCode-2026/ — Consolidated record of merged OpenCode challenge pull requests.
+- Pull_Requests/ — Pull request documentation, implementation, testing and review outcomes.
+- Issues/ — Bug discoveries, reproduction steps, root causes and resolution progress.
+- Code_Reviews/ — Independent review notes, testing results and limitations.
 
 ## Goals
 
@@ -72,6 +75,6 @@ Participated in the IIIT Allahabad OpenCode open-source challenge. As of Decembe
 
 ---
 
-More contributions will be added as I continue contributing to all open-source projects.
+More contributions will be added as I continue contributing to open-source projects.
 
-OpenCode contribution are organized by technical domain.
+OpenCode contributions are organized by technical domain.
